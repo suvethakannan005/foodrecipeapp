@@ -1,0 +1,46 @@
+.admin-recipes-card {
+  background: #dceee7;
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.admin-recipes-card h2 {
+  color: #315b25;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.admin-recipes-card table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-recipes-card th,
+.admin-recipes-card td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #dceee7;
+  color: #263b2c;
+}
+
+.admin-recipes-card th {
+  background: #28551d;
+  color: white;
+}
+
+.admin-recipes-card td button {
+  border: none;
+  background: #f5dada;
+  color: #a52a2a;
+  padding: 8px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.admin-recipes-card td button:hover {
+  background: #efbebe;
+}

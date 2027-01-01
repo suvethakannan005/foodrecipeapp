@@ -1,0 +1,98 @@
+.admin-sidebar {
+  width: 250px;
+  min-width: 250px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  align-self: flex-start;
+  background: #dceee7;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  flex-shrink: 0;
+  font-family: Arial, sans-serif;
+}
+
+.admin-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 5px;
+}
+
+.admin-brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.admin-brand h2 {
+  font-size: 19px;
+  color: #315b25;
+  margin: 0;
+}
+
+.admin-tagline {
+  color: #52665a;
+  font-size: 12px;
+  font-weight: 600;
+  margin: 8px 5px 15px;
+}
+
+.admin-sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-sidebar-menu a,
+.admin-sidebar-bottom button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 38px;
+  padding: 8px 12px;
+  color: #263b2c;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  border-radius: 10px;
+  cursor: pointer;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.admin-sidebar-menu a:hover,
+.admin-sidebar-bottom button:hover {
+  background: #c5e2d6;
+}
+
+.admin-sidebar-menu a.active {
+  background: #28551d;
+  color: white;
+}
+
+.admin-sidebar-image {
+  width: 120%;
+  height: 800px;
+  object-fit: cover;
+    margin-top: 20px;
+    margin-right:-20px;
+    margin-left:-20px;
+    
+}
+
+.admin-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px solid #c4dcd0;
+}
+
+.admin-sidebar-bottom button {
+  width: 100%;
+  color: #28551d;
+}

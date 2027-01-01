@@ -1,0 +1,33 @@
+html,
+body,
+#root,
+#root * {
+  font-family: Arial, sans-serif !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+.profile-topbar,
+.dashboard-topbar,
+.categories-topbar,
+.favorites-header,
+.meal-header,
+.shopping-header,
+.recommend-header,
+.search-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  background: #f5faf7;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}

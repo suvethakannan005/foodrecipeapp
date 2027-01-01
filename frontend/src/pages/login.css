@@ -1,0 +1,222 @@
+* {
+  box-sizing: border-box;
+}
+
+.login-page {
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  background-color: #effff0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  overflow: hidden;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 100%;
+  height: 100vh;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+}
+
+.login-logo-section {
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+
+.login-logo {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.login-form-section {
+  width: 50%;
+  max-width: 500px;
+  padding: 40px 38px;
+  background-color: white;
+  border-radius: 22px;
+  box-shadow: 0 8px 35px rgba(40, 80, 50, 0.12);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateX(-65px);
+}
+
+.login-heading {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.login-heading h2 {
+  color: #365d25;
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.login-heading p {
+  color: #333333;
+  font-size: 14px;
+  margin: 0;
+}
+
+.login-form-section form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-form-section input {
+  width: 100%;
+  height: 46px;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  background-color: #dceee7;
+  padding: 0 20px;
+  margin-bottom: 17px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.login-form-section input::placeholder {
+  color: #555555;
+}
+
+.forgot-password {
+  width: 100%;
+  text-align: center;
+  margin: -3px 0 20px;
+}
+
+.forgot-password a {
+  color: #28551d;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.signin-button {
+  width: 150px;
+  height: 45px;
+  border: none;
+  border-radius: 13px;
+  background-color: #28551d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signin-button:hover {
+  background-color: #36742b;
+}
+
+.google-button {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 12px;
+  background-color: #dceee7;
+  color: black;
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 25px;
+  cursor: pointer;
+}
+
+.login-footer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-top: 35px;
+}
+
+.login-footer a {
+  color: black;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.login-error {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+.forgot-password {
+  text-align: center;
+  margin: 12px 0 20px;
+}
+
+.forgot-password button {
+  background: none;
+  border: none;
+  color: #245a22;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+ 
+}
+
+.forgot-password button:hover {
+  text-decoration: underline;
+  color: #183f18;
+}
+.login-role-select {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 12px;
+  background: #dcefe9;
+  color: #245a22;
+  font-size: 15px;
+  outline: none;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .login-page {
+    padding: 20px;
+  }
+
+  .login-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .login-logo-section,
+  .login-form-section {
+    width: 100%;
+  }
+
+  .login-logo {
+    height: 250px;
+  }
+
+  .login-form-section {
+    padding: 30px 25px;
+  }
+
+  .login-heading {
+    margin-bottom: 30px;
+  }
+}
+@media (max-width: 768px) {
+  .login-form-section {
+    transform: none;
+  }
+}

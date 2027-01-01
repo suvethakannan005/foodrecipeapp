@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+.recommend-page {
+  display: flex;
+  min-height: 100vh;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+.recommend-content {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  min-height: 100vh;
+  padding: 100px 40px 30px;
+  box-sizing: border-box;
+}
+
+.recommend-banner {
+  background: #dceee7;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.recommend-banner h1 {
+  color: #315b25;
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.recommend-banner p {
+  font-size: 15px;
+  color: #52665a;
+  margin: 0;
+}
+
+.recommend-title {
+  color: #315b25;
+  margin: 30px 0 20px;
+  font-size: 22px;
+}
+
+.recommend-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.recommend-card {
+  background: #dceee7;
+  border-radius: 15px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 18px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recommend-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.recommend-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.recommend-card-info {
+  padding: 15px;
+}
+
+.recommend-card h3 {
+  color: #315b25;
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+.recommend-card p {
+  color: #52665a;
+  font-size: 14px;
+  margin: 0 0 12px;
+}
+
+.recommend-details {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-top: 12px;
+}
+
+.recommend-details span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #315b25;
+  font-size: 13px;
+}
+
+.recommend-card button {
+  display: block;
+  margin: 18px auto 0;
+  border: none;
+  background: #28551d;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.recommend-card button:hover {
+  background: #193d15;
+}
+
+.recommend-empty {
+  text-align: center;
+  color: #52665a;
+  background: #dceee7;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+@media (max-width: 1000px) {
+  .recommend-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .recommend-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 100px 20px 30px;
+  }
+
+  .recommend-banner {
+    padding: 22px 15px;
+  }
+
+  .recommend-banner h1 {
+    font-size: 23px;
+  }
+
+  .recommend-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,276 @@
+* {
+  box-sizing: border-box;
+}
+
+.ingredient-main {
+  margin-left: 250px;
+  width: calc(100% - 250px);
+  min-height: 100vh;
+  padding: 100px 30px 30px;
+  background: #f8fbf8;
+}
+
+.ingredient-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.ingredient-header h2 {
+  color: #245a22;
+  margin: 0;
+}
+
+.ingredient-header p {
+  color: #718071;
+  margin-top: 7px;
+}
+
+.ingredient-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.ingredient-user span {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #dceee7;
+  color: darkgreen;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  overflow: hidden;
+}
+
+.ingredient-user span img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ingredient-user strong {
+  font-size: 14px;
+}
+
+.ingredient-banner {
+  margin-top: 5px;
+  padding: 35px;
+  background: #dcefe9;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #245a22;
+}
+
+.ingredient-banner h1 {
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+.ingredient-banner p {
+  color: #526b59;
+  font-size: 14px;
+}
+
+.ingredient-search-box {
+  background: white;
+  padding: 28px;
+  margin-top: 25px;
+  border-radius: 16px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.ingredient-search-box h2,
+.ingredient-results h2 {
+  color: #245a22;
+  margin-top: 0;
+}
+
+.ingredient-search-box p {
+  color: #718071;
+  font-size: 14px;
+}
+
+.ingredient-input-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.ingredient-input-row input {
+  width: 320px;
+  max-width: 55%;
+  padding: 13px 15px;
+  border: 1px solid #cbded2;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+}
+
+.ingredient-input-row input:focus {
+  border-color: #245a22;
+}
+
+.ingredient-input-row button,
+.ingredient-search-button,
+.ingredient-recipe-card button {
+  background: #245a22;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.ingredient-input-row button {
+  white-space: nowrap;
+}
+
+.ingredient-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.ingredient-tags span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: #dcefe9;
+  color: #245a22;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.ingredient-tags button {
+  border: none;
+  background: transparent;
+  color: #245a22;
+  cursor: pointer;
+  display: flex;
+}
+
+.ingredient-search-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.ingredient-search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ingredient-results {
+  margin-top: 30px;
+}
+
+.ingredient-empty {
+  padding: 25px;
+  text-align: center;
+  background: white;
+  border-radius: 12px;
+  color: #718071;
+}
+
+.ingredient-recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.ingredient-recipe-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.ingredient-recipe-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+}
+
+.ingredient-recipe-card div {
+  padding: 15px;
+}
+
+.ingredient-recipe-card h3 {
+  color: #245a22;
+  margin-top: 0;
+}
+
+.ingredient-recipe-card p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #718071;
+  font-size: 13px;
+}
+
+.ingredient-recipe-card button {
+  margin-top: 8px;
+}
+
+
+
+
+.ingredient-chef-icon {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: #c5e5d9;
+  color: #245a22;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 45px;
+}
+
+
+
+
+@media (max-width: 850px) {
+  .ingredient-main {
+    margin-left: 210px;
+    width: calc(100% - 210px);
+    padding: 90px 18px 25px;
+  }
+
+  .ingredient-banner {
+    padding: 22px;
+  }
+
+  .ingredient-input-row input {
+    width: 250px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ingredient-main {
+    margin-left: 0;
+    width: 100%;
+    padding: 85px 15px 25px;
+  }
+
+  .ingredient-input-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ingredient-input-row input {
+    width: 100%;
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,115 @@
+.app-sidebar {
+  width: 250px;
+  min-width: 250px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #dcefe9;
+  padding: 18px 18px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  z-index: 1000;
+}
+
+.app-sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-sidebar-brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.app-sidebar-brand h2 {
+  font-size: 19px;
+  color: #245a22;
+  margin: 0;
+}
+
+.app-sidebar-tagline {
+  color: #526b59;
+  font-size: 12px;
+  margin: 6px 0 15px 5px;
+}
+
+.app-sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+  padding-bottom: 5px;
+}
+
+.app-sidebar-menu a,
+.app-sidebar-bottom button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 38px;
+  padding: 1px 12px;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #354b3b;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  background: transparent;
+  cursor: pointer;
+  box-sizing: border-box;
+  white-space: nowrap;
+}
+
+.app-sidebar-menu a svg,
+.app-sidebar-bottom button svg {
+  flex-shrink: 0;
+}
+
+.app-sidebar-menu a:hover,
+.app-sidebar-bottom button:hover {
+  background: #c4e1d5;
+}
+
+.app-sidebar-menu a.active {
+  background: #245a22;
+  color: white;
+}
+
+.app-sidebar-image {
+  width: 150%;
+  height: 150px;
+  margin:  10px 0 0 -20px;
+  border-radius: 10px;
+  object-fit: cover; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+ 
+}
+
+.app-sidebar-bottom {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #c4dcd0;
+}
+
+.app-sidebar-bottom button {
+  color: #245a22;
+}
+
+@media (max-width: 850px) {
+  .app-sidebar {
+    width: 210px;
+    min-width: 210px;
+  }
+
+  .app-sidebar-image {
+    height: 100px;
+  }
+}
